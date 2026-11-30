@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1c1916">
+    <title>Jelovnik | Barska Konoba Bar</title>
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <meta name="description" content="Pogledajte jelovnik Barske Konobe u Baru. Uživajte u ćevapima, pljeskavicama, domaćim jelima i tradicionalnim specijalitetima.">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jelovnik | Barska Konoba">
+<meta property="og:description" content="Pogledajte naš jelovnik i otkrijte domaće specijalitete, roštilj i tradicionalna jela.">
+<meta property="og:locale" content="sr_ME">
+<meta property="og:url" content="https://tvoj-domen.com/menu.html">
+
+<meta property="og:image" content="https://tvoj-domen.com/images/og-image.jpg">
+
+<meta property="og:image:width" content="1733">
+<meta property="og:image:height" content="908">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Rustični enterijer Barske Konobe sa tradicionalnim kamenim zidovima i toplim osvjetljenjem">
+    <meta name="author" content="Barska Konoba">
+    <meta name="robots" content="index, follow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+   <nav aria-label="Glavna navigacija">
+        <a href="index.html" class="logo">Barska Konoba</a>
+
+        <button
+    class="menu-button"
+    onclick="toggleMenu()"
+    aria-label="Otvori navigacioni meni"
+    aria-expanded="false"
+    aria-controls="nav-links"
+>
+    ☰
+</button>
+
+       <div class="nav-links" id="nav-links">
+            <a href="index.html">Početna</a>
+            <a href="menu.html" class="active" aria-current="page">Meni</a>
+            <a href="about.html">O nama</a>
+            <a href="contact.html">Kontakt</a>
+        </div>
+
+    </nav>
+   </header>
+
+    <main>
+
+        <section class="menu-page">
+
+            <div class="menu-heading">
+
+                <p>NAŠA KUHINJA</p>
+
+                <h1>Meni</h1>
+
+                <span>
+                    Domaći ukusi, pripremljeni sa pažnjom.
+                </span>
+
+            </div>
+
+
+            <div class="menu-category">
+
+                <h2>Roštilj</h2>
+
+                <div class="menu-items">
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Ćevapi</h3>
+                            <p>Tradicionalni domaći ćevapi sa prilogom.</p>
+                        </div>
+
+                        <strong>8.50 €</strong>
+                    </div>
+
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Pljeskavica</h3>
+                            <p>Domaća pljeskavica sa lukom i prilogom.</p>
+                        </div>
+
+                        <strong>9.00 €</strong>
+                    </div>
+
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Pileći file</h3>
+                            <p>Grilovani pileći file sa svježom salatom.</p>
+                        </div>
+
+                        <strong>9.50 €</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-category">
+
+                <h2>Domaća jela</h2>
+
+                <div class="menu-items">
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Teletina ispod sača</h3>
+                            <p>Tradicionalno pripremljena teletina.</p>
+                        </div>
+
+                        <strong>14.00 €</strong>
+                    </div>
+
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Kačamak</h3>
+                            <p>Domaći kačamak sa sirom i kajmakom.</p>
+                        </div>
+
+                        <strong>8.00 €</strong>
+                    </div>
+
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Njeguški pršut i sir</h3>
+                            <p>Izbor domaćeg pršuta i sira.</p>
+                        </div>
+
+                        <strong>10.00 €</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-category">
+
+                <h2>Piće</h2>
+
+                <div class="menu-items">
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Domaće crno vino</h3>
+                            <p>Čaša domaćeg vina.</p>
+                        </div>
+
+                        <strong>3.00 €</strong>
+                    </div>
+
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Domaće bijelo vino</h3>
+                            <p>Čaša domaćeg bijelog vina.</p>
+                        </div>
+
+                        <strong>3.00 €</strong>
+                    </div>
+
+
+                    <div class="menu-item">
+                        <div>
+                            <h3>Domaća rakija</h3>
+                            <p>Tradicionalna domaća rakija.</p>
+                        </div>
+
+                        <strong>3.00 €</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

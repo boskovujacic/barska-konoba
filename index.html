@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1c1916">
+    <title>Barska Konoba | Tradicionalna kuhinja u Baru</title>
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <meta name="description" content="Posjetite Barsku Konobu u Baru i uživajte u tradicionalnoj crnogorskoj kuhinji, domaćim jelima i specijalitetima sa roštilja.">
+
+    <!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Barska Konoba | Tradicionalna kuhinja u Baru">
+<meta property="og:description" content="Uživajte u domaćim jelima, tradicionalnoj kuhinji i specijalitetima sa roštilja.">
+<meta property="og:locale" content="sr_ME">
+<meta property="og:url" content="https://tvoj-domen.com/">
+<meta property="og:image" content="https://tvoj-domen.com/images/og-image.jpg">
+<meta property="og:image:width" content="1733">
+<meta property="og:image:height" content="908">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Rustični enterijer Barske Konobe sa tradicionalnim kamenim zidovima i toplim osvjetljenjem">
+
+    <meta name="author" content="Barska Konoba">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Glavna navigacija">
+            <a href="index.html" class="logo">Barska Konoba</a>
+           <button
+    class="menu-button"
+    onclick="toggleMenu()"
+    aria-label="Otvori navigacioni meni"
+    aria-expanded="false"
+    aria-controls="nav-links"
+>
+    ☰
+</button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="active" aria-current="page">Početna</a>
+                <a href="menu.html">Meni</a>
+                <a href="about.html">O nama</a>
+                <a href="contact.html">Kontakt</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-title">TRADICIJA • UKUS • DOMAĆA HRANA</p>
+
+                <h1>Dobrodošli u<br>Barsku Konobu</h1>
+
+                <p class="hero-text">
+                    Uživajte u tradicionalnim jelima,
+                    domaćem roštilju i atmosferi Bara.
+                </p>
+
+                <a href="menu.html" class="button" aria-label="Pogledajte jelovnik Barske Konobe">
+    POGLEDAJ MENI
+</a>
+            </div>
+
+        </section>
+
+
+        <section class="offer">
+
+            <p class="small-title">ŠTA NUDIMO</p>
+
+            <h2>Ukusi koje ćete pamtiti</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icon">🥩</div>
+                    <h3>Roštilj</h3>
+                    <p>
+                        Svježe meso pripremljeno
+                        na tradicionalan način.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">🍲</div>
+                    <h3>Domaća jela</h3>
+                    <p>
+                        Recepti koji se prenose
+                        generacijama.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">🍷</div>
+                    <h3>Domaće vino</h3>
+                    <p>
+                        Izbor domaćih vina koja
+                        savršeno prate naše specijalitete.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+<section class="gallery" aria-labelledby="gallery-title">
+<h2 id="gallery-title">Galerija</h2>
+    <div class="gallery-grid">
+
+    <button class="gallery-item" onclick="openImage(this.querySelector('img'))" aria-label="Otvori fotografiju: Tradicionalno domaće jelo u Barskoj Konobi">
+    <img src="images/food1.jpg" alt="Tradicionalno domaće jelo u Barskoj Konobi">
+</button>
+
+<button class="gallery-item" onclick="openImage(this.querySelector('img'))" aria-label="Otvori fotografiju: Specijalitet sa roštilja pripremljen u Barskoj Konobi">
+    <img src="images/food2.jpg" alt="Specijalitet sa roštilja pripremljen u Barskoj Konobi">
+</button>
+
+<button class="gallery-item" onclick="openImage(this.querySelector('img'))" aria-label="Otvori fotografiju: Domaća tradicionalna kuhinja">
+    <img src="images/food3.jpg" alt="Domaća tradicionalna kuhinja">
+</button>
+
+<button class="gallery-item" onclick="openImage(this.querySelector('img'))" aria-label="Otvori fotografiju: Svježe pripremljeno meso sa roštilja">
+    <img src="images/food4.jpg" alt="Svježe pripremljeno meso sa roštilja">
+</button>
+
+<button class="gallery-item" onclick="openImage(this.querySelector('img'))" aria-label="Otvori fotografiju: Tradicionalni specijalitet domaće kuhinje">
+    <img src="images/food5.jpg" alt="Tradicionalni specijalitet domaće kuhinje">
+</button>
+
+<button class="gallery-item" onclick="openImage(this.querySelector('img'))" aria-label="Otvori fotografiju: Ambijent i gastronomija Barske Konobe">
+    <img src="images/food6.jpg" alt="Ambijent i gastronomija Barske Konobe">
+</button>
+</div>
+
+<div class="lightbox" id="lightbox">
+
+    <button class="lightbox-close" onclick="closeImage()" aria-label="Zatvori fotografiju">×</button>
+
+<button class="lightbox-prev" onclick="previousImage()" aria-label="Prethodna fotografija">&#10094;</button>
+
+   <img id="lightbox-image" src="images/food1.jpg" alt="Uvećana slika">
+<button class="lightbox-next" onclick="nextImage()" aria-label="Sljedeća fotografija">&#10095;</button>
+
+</div>
+
+</section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
