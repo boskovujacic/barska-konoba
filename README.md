@@ -7,6 +7,8 @@ A modern, responsive restaurant website built with HTML, CSS and JavaScript.
 
 ## 📸 About the Project
 
+![Barska Konoba Website](screenshot.png)
+
 Barska Konoba is a restaurant website concept designed to present a traditional restaurant in Bar, Montenegro.
 
 The website focuses on clean design, easy navigation, responsive layouts and a pleasant user experience across desktop and mobile devices.
